@@ -54,7 +54,7 @@ sbt coverageReport
 
 Coverage reports will be in your
 `target/scala-<scala-version>/scoverage-report` directory.  There are
-HTML and XML reports. The XML is useful if you need to programatically
+HTML and XML reports. The XML is useful if you need to programmatically
 use the results, or if you're writing a tool.
 
 **NOTE**: If you're running the coverage reports from within an sbt
