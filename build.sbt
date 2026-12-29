@@ -2,7 +2,7 @@ name := "sbt-scoverage"
 
 import sbt.ScriptedPlugin.autoImport.scriptedLaunchOpts
 
-lazy val scoverageVersion = "2.5.2"
+lazy val scoverageVersion = "2.5.3"
 
 inThisBuild(
   List(
